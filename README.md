@@ -118,7 +118,7 @@ OmniNotes provides a transparent provider configuration system:
 
 The public beta APK will be provided through **GitHub Releases**.
 
-1. Download the latest `OmniNotes-0.9.0-beta.1.apk` from the [Releases](https://github.com/avanonex/OmniNotes/releases) page.
+1. Download the latest `OmniNotes-0.9.0-beta.1.apk` from the [Releases](https://github.com/OneShadowAK/OmniNotes/releases) page.
 2. Open the downloaded APK on your Android device (Android 7.0 / API 24 or higher required).
 3. If prompted, grant permission to install from your browser or file manager.
 4. Launch **OmniNotes** from your app drawer.
