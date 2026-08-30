@@ -1,0 +1,6 @@
+{
+  "name": "OmniNotes",
+  "description": "Offline-first intelligent notes app with custom themes, rich editor, translations, and multi-provider AI tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
